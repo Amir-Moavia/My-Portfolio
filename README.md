@@ -39,7 +39,6 @@ app/
   page.js
 public/
   favicon.svg
-  WhatsApp Image 2026-01-13 at 6.05.04 PM.jpeg
 next.config.mjs
 package.json
 ```
@@ -52,7 +51,7 @@ package.json
 - **Hospital Appointment Management System** — C++ record and appointment workflow.
 - **Simple ATM System** — C++ console application.
 
-Project links lead to their respective GitHub repositories.
+The original profile image remains at the repository root and is referenced directly by the portfolio. Project links lead to their respective GitHub repositories.
 
 ## Contact
 
