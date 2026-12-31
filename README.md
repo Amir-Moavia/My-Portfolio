@@ -1,63 +1,60 @@
-# Personal Portfolio | Amir Moavia
-A modern, responsive, and animated personal portfolio website designed to showcase my journey as a Computer Science Undergraduate (AWKUM '29) specializing in C++ development and AI systems.
+# Amir Moavia | Portfolio
 
-🚀 Live Demo
-[ https://amir-moavia.github.io/My-Portfolio/]
+A personal portfolio built with **Next.js, React and JavaScript**. The site presents selected projects, technical foundations and contact information with a responsive editorial visual system.
 
-🛠️ Tech Stack
-Frontend: HTML5, CSS3 (Custom Variables, CSS Grid, Flexbox).
+## Stack
 
-Interactivity: Vanilla JavaScript (ES6+, Intersection Observer API).
+- Next.js App Router
+- React
+- JavaScript
+- CSS
+- Google Fonts (DM Sans and DM Serif Display)
 
-Icons: FontAwesome 6.4.0.
+## Run locally
 
-Fonts: Google Fonts (Poppins).
+Requirements: Node.js 20.9 or later.
 
-✨ Key Features
-Responsive Navigation: A mobile-friendly hamburger menu with smooth transitions.
+```bash
+git clone -b portfolio-redesign https://github.com/Amir-Moavia/My-Portfolio.git
+cd My-Portfolio
+npm install
+npm run dev
+```
 
-Dynamic UI Animations:
+Open http://localhost:3000.
 
-Skill Bars: Interactive progress bars that animate when scrolled into view.
+To create a production build:
 
-Hero Section: Multi-title animated display highlighting roles like "C++ Developer" and "AI Engineer".
+```bash
+npm run build
+npm start
+```
 
-Entrance Animations: Section headers and cards utilize a fadeInUp effect for a polished entrance.
+## Project structure
 
-Smart Header: The navbar changes appearance on scroll and automatically highlights the active section link.
+```text
+app/
+  globals.css
+  layout.js
+  page.js
+public/
+  favicon.svg
+  WhatsApp Image 2026-01-13 at 6.05.04 PM.jpeg
+next.config.mjs
+package.json
+```
 
-Smooth Scrolling: Custom JavaScript-driven smooth scrolling for all internal navigation.
+## Featured work
 
-Project Showcase: A clean grid layout featuring hover-responsive cards for featured repositories.
+- **Dastarkhwan AI** — AI-assisted restaurant business intelligence.
+- **Habit Flow** — browser-based habit tracking.
+- **Banking Management System** — C++ object-oriented programming project.
+- **Hospital Appointment Management System** — C++ record and appointment workflow.
+- **Simple ATM System** — C++ console application.
 
-📁 Project Structure
-Plaintext
-├── index.html      # Main site structure and content
-├── style.css       # Custom styling, layouts, and animations
-├── script.js       # Intersection observers, UI logic, and form handling
-└── README.md       # Project documentation
-🖥️ Getting Started
-Clone the repository:
+Project links lead to their respective GitHub repositories.
 
-Bash
-git clone https://github.com/Amir-Moavia/My-Portfolio.git
-Run the project:
-Simply open index.html in any modern web browser to view the site locally.
+## Contact
 
-🎯 About Me
-I am a highly motivated Computer Science student focusing on building structured, scalable, and intelligent applications. My core technical expertise includes:
-
-Programming: C++ (90%) and JavaScript (80%).
-
-Principles: Object-Oriented Programming (OOP) and Problem Solving.
-
-Tools: Git, GitHub, and VS Code.
-
-📬 Contact Information
-Location: Mardan, Pakistan.
-
-LinkedIn: Amir Moavia.
-
-GitHub: @Amir-Moavia.
-
-Email: amirmoavia969@google.com.
+- LinkedIn: https://www.linkedin.com/in/amirmoavia/
+- GitHub: https://github.com/Amir-Moavia
